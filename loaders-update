@@ -26,7 +26,7 @@
 
 #### Functions & data ####
 
-readonly Version="loaders-update v1.5.1"
+readonly Version="loaders-update v1.5.2"
 # Available modes
 readonly WMN="shoot-me"
 readonly SMN="show-me"
@@ -227,7 +227,7 @@ CopyEfiLoader()
 EfiUpdate()
 {
 	local SourceFile TargetPartition MountedDest
-	local mt cmd e lf f ptol
+	local mt cmd e lf f
 	# global FBSDL: is a loader found in TargetPartition?
 
 	TargetPartition="$1"
